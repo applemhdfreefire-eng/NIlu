@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1900" viewBox="0 0 1800 1900" role="img" aria-labelledby="title description">
+  <title id="title">Nilu Sewing Parts Android app screen mockups</title>
+  <desc id="description">Six native Android screen concepts: account setup, sign in, saved bills, saved quotations, bill editor, and A4 bill preview with print and PDF actions.</desc>
+  <defs>
+    <linearGradient id="brand" x1="0" x2="1">
+      <stop stop-color="#173e58"/>
+      <stop offset=".68" stop-color="#176b77"/>
+      <stop offset="1" stop-color="#0b9b94"/>
+    </linearGradient>
+    <linearGradient id="paperHead" x1="0" x2="1">
+      <stop stop-color="#fff8ed"/>
+      <stop offset=".72" stop-color="#fffaf4"/>
+      <stop offset="1" stop-color="#f8e9f1"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="7" stdDeviation="10" flood-color="#173e58" flood-opacity=".14"/>
+    </filter>
+    <style>
+      text { font-family: Inter, "Segoe UI", Arial, sans-serif; }
+      .phone { fill:#fff; stroke:#d4dde3; stroke-width:2; }
+      .muted { fill:#71818d; }
+      .ink { fill:#203f56; }
+      .teal { fill:#0b9b94; }
+      .tiny { font-size:11px; }
+      .small { font-size:13px; }
+      .label { font-size:14px; font-weight:700; fill:#203f56; }
+      .body { font-size:13px; fill:#40566a; }
+      .strong { font-weight:700; }
+      .screenTitle { font-size:23px; font-weight:750; fill:#203f56; }
+      .card { fill:#fff; stroke:#e5eaf0; stroke-width:1.5; }
+      .field { fill:#fff; stroke:#cfdbe4; stroke-width:1.4; }
+      .primary { fill:#0b9b94; }
+      .purple { fill:#49359d; }
+    </style>
+  </defs>
+  <rect width="1800" height="1900" fill="#f3f6f8"/>
+  <path d="M0 0h1800v190H0z" fill="url(#brand)"/>
+  <text x="78" y="78" fill="#fff" font-size="17" font-weight="700" letter-spacing="3">NATIVE ANDROID APP</text>
+  <text x="78" y="135" fill="#fff" font-size="39" font-weight="750">Nilu Sewing Parts</text>
+  <text x="80" y="169" fill="#d7eff0" font-size="17">Screen preview · native layouts · A4 bill / quotation workflow</text>
+  <g transform="translate(1440 54)">
+    <rect width="270" height="74" rx="18" fill="#ffffff1c" stroke="#ffffff50"/>
+    <text x="22" y="31" fill="#fff" font-size="14" font-weight="700">A4 PDF</text>
+    <text x="22" y="54" fill="#d7eff0" font-size="13">Download · Print · Preview</text>
+  </g>
+
+  <!-- Setup -->
+  <g transform="translate(65 230)" filter="url(#shadow)">
+    <rect class="phone" width="520" height="760" rx="34"/>
+    <rect x="12" y="12" width="496" height="736" rx="25" fill="#f3f5f8"/>
+    <path d="M184 12h152v8q0 12-12 12h-128q-12 0-12-12z" fill="#203f56"/>
+    <text x="34" y="54" class="tiny ink strong">9:41</text><text x="445" y="54" class="tiny ink">●  Wi-Fi  ▰</text>
+    <rect x="42" y="141" width="436" height="590" rx="20" class="card" filter="url(#shadow)"/>
+    <image href="../assets/nilu-logo.png" x="68" y="170" width="56" height="56" preserveAspectRatio="xMidYMid meet"/>
+    <text x="68" y="259" font-size="12" letter-spacing="1.5" font-weight="800" fill="#0b9b94">NILU SEWING PARTS</text>
+    <text x="68" y="302" class="screenTitle">Set up your account</text>
+    <text x="68" y="331" class="body">Create the owner login for your bills</text>
+    <text x="68" y="350" class="body">and price quotations.</text>
+    <text x="68" y="390" class="label">Username</text>
+    <rect x="68" y="400" width="384" height="47" rx="8" class="field"/>
+    <text x="84" y="430" class="small muted">Enter username</text>
+    <text x="68" y="477" class="label">Password (6 digits)</text>
+    <rect x="68" y="487" width="384" height="47" rx="8" class="field"/>
+    <text x="84" y="517" class="small muted">••••••</text>
+    <text x="68" y="564" class="label">Confirm password</text>
+    <rect x="68" y="574" width="384" height="47" rx="8" class="field"/>
+    <text x="84" y="604" class="small muted">••••••</text>
+    <rect x="68" y="633" width="384" height="1" fill="#edf0f2"/>
+    <rect x="68" y="666" width="384" height="48" rx="9" class="primary"/>
+    <text x="260" y="696" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">Create account</text>
+    <text x="260" y="730" text-anchor="middle" class="tiny muted">Your account is stored on this device</text>
+    <rect x="216" y="738" width="88" height="4" rx="2" fill="#52677b"/>
+  </g>
+  <text x="325" y="1018" text-anchor="middle" class="label">01 · FIRST-TIME SETUP</text>
+
+  <!-- Login -->
+  <g transform="translate(640 230)" filter="url(#shadow)">
+    <rect class="phone" width="520" height="760" rx="34"/>
+    <rect x="12" y="12" width="496" height="736" rx="25" fill="#f3f5f8"/>
+    <path d="M184 12h152v8q0 12-12 12h-128q-12 0-12-12z" fill="#203f56"/>
+    <text x="34" y="54" class="tiny ink strong">9:41</text><text x="445" y="54" class="tiny ink">●  Wi-Fi  ▰</text>
+    <rect x="42" y="205" width="436" height="465" rx="20" class="card" filter="url(#shadow)"/>
+    <image href="../assets/nilu-logo.png" x="68" y="236" width="56" height="56" preserveAspectRatio="xMidYMid meet"/>
+    <text x="68" y="324" font-size="12" letter-spacing="1.5" font-weight="800" fill="#0b9b94">NILU SEWING PARTS</text>
+    <text x="68" y="367" class="screenTitle">Sign in</text>
+    <text x="68" y="395" class="body">Manage bills and price quotations.</text>
+    <text x="68" y="435" class="label">Username</text>
+    <rect x="68" y="445" width="384" height="47" rx="8" class="field"/>
+    <text x="84" y="475" class="small muted">Username</text>
+    <text x="68" y="522" class="label">Six-digit password</text>
+    <rect x="68" y="532" width="384" height="47" rx="8" class="field"/>
+    <text x="84" y="562" class="small muted">••••••</text>
+    <rect x="68" y="600" width="384" height="50" rx="9" class="primary"/>
+    <text x="260" y="631" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">Sign in</text>
+    <text x="260" y="685" text-anchor="middle" class="small muted">Private local document storage</text>
+    <rect x="216" y="738" width="88" height="4" rx="2" fill="#52677b"/>
+  </g>
+  <text x="900" y="1018" text-anchor="middle" class="label">02 · SIGN IN</text>
+
+  <!-- Saved bills -->
+  <g transform="translate(1215 230)" filter="url(#shadow)">
+    <rect class="phone" width="520" height="760" rx="34"/>
+    <rect x="12" y="12" width="496" height="736" rx="25" fill="#f3f5f8"/>
+    <path d="M184 12h152v8q0 12-12 12h-128q-12 0-12-12z" fill="#203f56"/>
+    <text x="34" y="54" class="tiny ink strong">9:41</text><text x="445" y="54" class="tiny ink">●  Wi-Fi  ▰</text>
+    <path d="M12 69h496v68H12z" fill="url(#brand)"/>
+    <text x="46" y="111" text-anchor="middle" fill="#fff" font-size="21">☰</text>
+    <image href="../assets/nilu-logo.png" x="72" y="84" width="36" height="36" preserveAspectRatio="xMidYMid meet"/>
+    <text x="120" y="101" fill="#fff" font-size="15" font-weight="700">Nilu Sewing Parts</text>
+    <text x="120" y="120" fill="#d7eff0" font-size="10">Bill &amp; quotation manager</text>
+    <text x="34" y="165" class="tiny teal strong" letter-spacing="1.5">SALES &amp; ACCOUNTS</text>
+    <text x="34" y="195" class="screenTitle">Bills &amp; Challans</text>
+    <rect x="34" y="211" width="452" height="46" rx="9" class="primary"/>
+    <text x="260" y="240" text-anchor="middle" fill="#fff" class="small strong">＋  New bill / challan</text>
+    <rect x="34" y="267" width="220" height="36" rx="8" fill="#e0f1fc"/><text x="50" y="291" class="small strong" fill="#1887c1">▧  Saved bills</text>
+    <rect x="264" y="267" width="222" height="36" rx="8" class="card"/><text x="280" y="291" class="small ink">＋  New quotation</text>
+    <rect x="34" y="310" width="452" height="94" rx="12" class="card"/>
+    <rect x="47" y="322" width="426" height="31" rx="7" fill="#e0f1fc"/><text x="60" y="343" class="small strong ink">12   Saved bills</text>
+    <rect x="47" y="361" width="426" height="31" rx="7" fill="#fff1c8"/><text x="60" y="382" class="small strong ink">৳ 84,500.00   Total document value</text>
+    <rect x="34" y="415" width="452" height="121" rx="13" class="card"/>
+    <text x="52" y="442" class="label">Search</text>
+    <rect x="52" y="451" width="416" height="40" rx="7" class="field"/>
+    <text x="65" y="476" class="small muted">Customer or document number</text>
+    <rect x="52" y="499" width="197" height="27" rx="6" fill="#f3f5f8"/><text x="65" y="518" class="tiny ink">From date</text>
+    <rect x="269" y="499" width="199" height="27" rx="6" fill="#f3f5f8"/><text x="282" y="518" class="tiny ink">To date</text>
+    <text x="35" y="566" class="label">Saved bills</text>
+    <rect x="34" y="578" width="452" height="128" rx="12" class="card"/>
+    <text x="51" y="603" class="small strong ink">Bill #B-00012</text><text x="465" y="603" text-anchor="end" class="tiny muted">2026-12-06</text>
+    <text x="51" y="627" class="body strong">Rahman Traders</text>
+    <text x="51" y="649" class="tiny muted">PO: 874  ·  ৳ 12,450.00</text>
+    <rect x="50" y="663" width="91" height="29" rx="6" fill="#e1f4f1"/><text x="95" y="682" text-anchor="middle" class="tiny teal strong">View</text>
+    <rect x="151" y="663" width="91" height="29" rx="6" fill="#f0eef9"/><text x="196" y="682" text-anchor="middle" class="tiny purple strong">Edit</text>
+    <rect x="252" y="663" width="91" height="29" rx="6" fill="#f0eef9"/><text x="297" y="682" text-anchor="middle" class="tiny purple strong">Print</text>
+    <rect x="353" y="663" width="91" height="29" rx="6" fill="#f0eef9"/><text x="398" y="682" text-anchor="middle" class="tiny purple strong">PDF</text>
+    <rect x="216" y="738" width="88" height="4" rx="2" fill="#52677b"/>
+  </g>
+  <text x="1475" y="1018" text-anchor="middle" class="label">03 · SAVED BILLS</text>
+
+  <!-- Saved quotations -->
+  <g transform="translate(65 1080)" filter="url(#shadow)">
+    <rect class="phone" width="520" height="760" rx="34"/>
+    <rect x="12" y="12" width="496" height="736" rx="25" fill="#f3f5f8"/>
+    <path d="M184 12h152v8q0 12-12 12h-128q-12 0-12-12z" fill="#203f56"/>
+    <text x="34" y="54" class="tiny ink strong">9:41</text><text x="445" y="54" class="tiny ink">●  Wi-Fi  ▰</text>
+    <path d="M12 69h496v68H12z" fill="url(#brand)"/>
+    <text x="46" y="111" text-anchor="middle" fill="#fff" font-size="21">☰</text>
+    <image href="../assets/nilu-logo.png" x="72" y="84" width="36" height="36" preserveAspectRatio="xMidYMid meet"/>
+    <text x="120" y="101" fill="#fff" font-size="15" font-weight="700">Nilu Sewing Parts</text>
+    <text x="120" y="120" fill="#d7eff0" font-size="10">Bill &amp; quotation manager</text>
+    <text x="34" y="165" class="tiny teal strong" letter-spacing="1.5">SALES &amp; ACCOUNTS</text>
+    <text x="34" y="195" class="screenTitle">Manual Sales Price</text>
+    <text x="34" y="222" class="screenTitle">Quotations</text>
+    <rect x="34" y="238" width="452" height="46" rx="9" class="primary"/>
+    <text x="260" y="267" text-anchor="middle" fill="#fff" class="small strong">＋  New price quotation</text>
+    <rect x="34" y="294" width="220" height="36" rx="8" class="card"/><text x="50" y="318" class="small ink">＋  New bill / challan</text>
+    <rect x="264" y="294" width="222" height="36" rx="8" fill="#e0f1fc"/><text x="280" y="318" class="small strong ink">▧  Saved quotations</text>
+    <rect x="34" y="337" width="452" height="92" rx="12" class="card"/>
+    <rect x="47" y="349" width="426" height="30" rx="7" fill="#e0f1fc"/><text x="60" y="370" class="small strong ink">4   Saved quotations</text>
+    <rect x="47" y="387" width="426" height="30" rx="7" fill="#fff1c8"/><text x="60" y="408" class="small strong ink">৳ 25,300.00   Total quotation value</text>
+    <rect x="34" y="440" width="452" height="110" rx="13" class="card"/>
+    <text x="52" y="466" class="label">Search</text>
+    <rect x="52" y="475" width="416" height="37" rx="7" class="field"/>
+    <text x="65" y="499" class="small muted">Customer or document number</text>
+    <rect x="52" y="518" width="197" height="25" rx="6" fill="#f3f5f8"/><text x="65" y="536" class="tiny ink">From date</text>
+    <rect x="269" y="518" width="199" height="25" rx="6" fill="#f3f5f8"/><text x="282" y="536" class="tiny ink">To date</text>
+    <text x="35" y="578" class="label">Saved quotations</text>
+    <rect x="34" y="590" width="452" height="124" rx="12" class="card"/>
+    <text x="51" y="615" class="small strong ink">Quote #Q-00004</text><text x="465" y="615" text-anchor="end" class="tiny muted">2026-12-04</text>
+    <text x="51" y="640" class="body strong">Sunrise Fashion</text>
+    <text x="51" y="660" class="tiny muted">Indent: 221  ·  ৳ 8,300.00</text>
+    <rect x="50" y="671" width="91" height="29" rx="6" fill="#e1f4f1"/><text x="95" y="690" text-anchor="middle" class="tiny teal strong">View</text>
+    <rect x="151" y="671" width="91" height="29" rx="6" fill="#f0eef9"/><text x="196" y="690" text-anchor="middle" class="tiny purple strong">Edit</text>
+    <rect x="252" y="671" width="91" height="29" rx="6" fill="#f0eef9"/><text x="297" y="690" text-anchor="middle" class="tiny purple strong">Print</text>
+    <rect x="353" y="671" width="91" height="29" rx="6" fill="#f0eef9"/><text x="398" y="690" text-anchor="middle" class="tiny purple strong">PDF</text>
+    <rect x="216" y="738" width="88" height="4" rx="2" fill="#52677b"/>
+  </g>
+  <text x="325" y="1868" text-anchor="middle" class="label">04 · SAVED QUOTATIONS</text>
+
+  <!-- Editor -->
+  <g transform="translate(640 1080)" filter="url(#shadow)">
+    <rect class="phone" width="520" height="760" rx="34"/>
+    <rect x="12" y="12" width="496" height="736" rx="25" fill="#f3f5f8"/>
+    <path d="M184 12h152v8q0 12-12 12h-128q-12 0-12-12z" fill="#203f56"/>
+    <text x="34" y="54" class="tiny ink strong">9:41</text><text x="445" y="54" class="tiny ink">●  Wi-Fi  ▰</text>
+    <path d="M12 69h496v68H12z" fill="url(#brand)"/>
+    <text x="46" y="111" text-anchor="middle" fill="#fff" font-size="25">‹</text>
+    <image href="../assets/nilu-logo.png" x="72" y="84" width="36" height="36" preserveAspectRatio="xMidYMid meet"/>
+    <text x="120" y="101" fill="#fff" font-size="15" font-weight="700">Nilu Sewing Parts</text>
+    <text x="120" y="120" fill="#d7eff0" font-size="10">Bill &amp; quotation manager</text>
+    <text x="34" y="171" class="screenTitle">New Bill / Challan</text>
+    <rect x="396" y="148" width="90" height="34" rx="7" fill="#f0eef9"/><text x="441" y="170" text-anchor="middle" class="small strong purple">Back</text>
+    <rect x="34" y="194" width="452" height="218" rx="13" class="card"/>
+    <text x="52" y="222" class="label">Customer details</text>
+    <text x="52" y="251" class="tiny ink strong">Customer / business name *</text>
+    <rect x="52" y="259" width="416" height="37" rx="7" class="field"/><text x="65" y="283" class="small muted">Type or select saved customer</text>
+    <text x="52" y="319" class="tiny ink strong">Bill number</text><rect x="52" y="327" width="196" height="34" rx="7" class="field"/><text x="65" y="349" class="small teal strong">B-00013</text>
+    <text x="264" y="319" class="tiny ink strong">Date</text><rect x="264" y="327" width="204" height="34" rx="7" class="field"/><text x="277" y="349" class="small ink">2026-12-06</text>
+    <text x="52" y="382" class="tiny ink strong">Indent / PO / Address</text><rect x="52" y="390" width="416" height="1" fill="#e7ebe8"/>
+    <text x="34" y="444" class="label">Bill Items</text>
+    <rect x="375" y="421" width="111" height="34" rx="8" class="primary"/>
+    <text x="430" y="443" text-anchor="middle" class="tiny strong" fill="#fff">＋ Add Product</text>
+    <text x="34" y="464" class="tiny muted">Item units: Pcs · Set · Ltr · Dzn · Kg</text>
+    <rect x="34" y="476" width="452" height="224" rx="13" class="card"/>
+    <text x="52" y="503" class="tiny teal strong">SL. 01</text><text x="468" y="503" text-anchor="end" class="small" fill="#e83f5b">×</text>
+    <text x="52" y="529" class="tiny ink strong">Description</text><rect x="52" y="536" width="416" height="34" rx="7" class="field"/><text x="65" y="558" class="small ink">Industrial sewing needle</text>
+    <text x="52" y="590" class="tiny ink strong">Quantity</text><text x="268" y="590" class="tiny ink strong">Unit</text>
+    <rect x="52" y="597" width="190" height="34" rx="7" class="field"/><text x="65" y="619" class="small ink">12</text>
+    <rect x="260" y="597" width="208" height="34" rx="7" class="field"/><text x="273" y="619" class="small ink">Pcs     ▾</text>
+    <text x="52" y="652" class="tiny ink strong">Rate (৳)</text><text x="268" y="652" class="tiny ink strong">Taka (৳)</text>
+    <rect x="52" y="659" width="190" height="34" rx="7" class="field"/><text x="65" y="681" class="small ink">125.00</text>
+    <rect x="260" y="659" width="208" height="34" rx="7" fill="#e1f4f1" stroke="#c7e5df"/><text x="273" y="681" class="small ink strong">৳ 1,500.00</text>
+    <rect x="34" y="708" width="452" height="28" rx="7" fill="#e1f4f1"/><text x="50" y="727" class="tiny ink strong">Subtotal  ৳ 1,500     Discount  − ৳ 0</text>
+    <rect x="216" y="738" width="88" height="4" rx="2" fill="#52677b"/>
+  </g>
+  <text x="900" y="1868" text-anchor="middle" class="label">05 · CREATE / EDIT BILL OR QUOTATION</text>
+
+  <!-- Document detail / preview -->
+  <g transform="translate(1215 1080)" filter="url(#shadow)">
+    <rect class="phone" width="520" height="760" rx="34"/>
+    <rect x="12" y="12" width="496" height="736" rx="25" fill="#f3f5f8"/>
+    <path d="M184 12h152v8q0 12-12 12h-128q-12 0-12-12z" fill="#203f56"/>
+    <text x="34" y="54" class="tiny ink strong">9:41</text><text x="445" y="54" class="tiny ink">●  Wi-Fi  ▰</text>
+    <path d="M12 69h496v68H12z" fill="url(#brand)"/>
+    <text x="46" y="111" text-anchor="middle" fill="#fff" font-size="25">‹</text>
+    <image href="../assets/nilu-logo.png" x="72" y="84" width="36" height="36" preserveAspectRatio="xMidYMid meet"/>
+    <text x="120" y="101" fill="#fff" font-size="15" font-weight="700">Nilu Sewing Parts</text>
+    <text x="120" y="120" fill="#d7eff0" font-size="10">Bill &amp; quotation manager</text>
+    <text x="34" y="169" class="screenTitle">Bill #B-00012</text>
+    <rect x="34" y="183" width="129" height="35" rx="7" fill="#f0eef9"/><text x="98" y="206" text-anchor="middle" class="tiny strong purple">← Back</text>
+    <rect x="172" y="183" width="129" height="35" rx="7" fill="#f0eef9"/><text x="236" y="206" text-anchor="middle" class="tiny strong purple">Edit</text>
+    <rect x="310" y="183" width="176" height="35" rx="7" fill="#f0eef9"/><text x="398" y="206" text-anchor="middle" class="tiny strong purple">＋ New</text>
+    <text x="34" y="246" class="label">Document preview · A4</text>
+    <rect x="40" y="257" width="440" height="440" fill="#fff" stroke="#d7dce0" filter="url(#shadow)"/>
+    <rect x="40" y="257" width="440" height="64" fill="url(#paperHead)"/>
+    <rect x="40" y="318" width="440" height="3" class="purple"/>
+    <image href="../assets/nilu-logo.png" x="52" y="271" width="35" height="35" preserveAspectRatio="xMidYMid meet"/>
+    <text x="282" y="280" text-anchor="middle" font-size="15" font-weight="800" fill="#352b87">মেসার্স নিলু সুইং পার্টস</text>
+    <text x="282" y="298" text-anchor="middle" font-size="12" font-weight="800" fill="#14796e">M/S. NILU SEWING PARTS</text>
+    <text x="282" y="312" text-anchor="middle" font-size="8" fill="#403395">All Kinds of Garments Machine Spare Parts &amp; Accessories</text>
+    <rect x="402" y="257" width="78" height="22" rx="0" fill="#b62d83"/><text x="441" y="273" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">BILL</text>
+    <rect x="40" y="321" width="440" height="27" fill="#e7f2ef"/>
+    <text x="54" y="339" font-size="9" font-weight="700" fill="#203f56">No. B-00012</text>
+    <text x="265" y="339" text-anchor="middle" font-size="9" font-weight="700" fill="#403395">BILL / MEMO</text>
+    <text x="468" y="339" text-anchor="end" font-size="9" fill="#203f56">06 / 12 / 2026</text>
+    <rect x="52" y="348" width="416" height="35" fill="#fff" stroke="#65518d"/>
+    <rect x="52" y="348" width="52" height="17" fill="#49359d"/><text x="61" y="360" font-size="8" font-weight="700" fill="#fff">Name</text>
+    <text x="111" y="360" font-size="8" fill="#282432">Rahman Traders</text>
+    <rect x="52" y="365" width="52" height="18" fill="#49359d"/><text x="59" y="377" font-size="8" font-weight="700" fill="#fff">Address</text>
+    <text x="111" y="377" font-size="8" fill="#282432">Chattogram</text>
+    <rect x="52" y="383" width="416" height="17" fill="#49359d"/>
+    <text x="66" y="395" font-size="8" font-weight="700" fill="#fff">SL.</text><text x="188" y="395" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">Description</text><text x="347" y="395" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">Quantity</text><text x="410" y="395" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">Rate</text><text x="457" y="395" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">Taka</text>
+    <g stroke="#766b98" stroke-width=".6">
+      <path d="M52 400h416M52 415h416M52 430h416M52 445h416M52 460h416M52 475h416M52 490h416M52 505h416M52 520h416M52 535h416M52 550h416M52 565h416M52 580h416M52 595h416M52 610h416"/>
+      <path d="M80 383v227M325 383v227M368 383v227M420 383v227M468 383v227"/>
+    </g>
+    <text x="89" y="411" font-size="7" fill="#282432">Industrial sewing needle</text><text x="345" y="411" font-size="7" fill="#282432">12 Pcs</text><text x="412" y="411" font-size="7" fill="#282432">125</text><text x="457" y="411" font-size="7" fill="#282432">1,500</text>
+    <rect x="52" y="610" width="416" height="19" fill="#e9f4f1" stroke="#766b98"/>
+    <text x="411" y="623" font-size="8" font-weight="700" fill="#403395">Total</text><text x="458" y="623" text-anchor="end" font-size="8" font-weight="700" fill="#203f56">৳ 1,500</text>
+    <rect x="52" y="629" width="416" height="19" fill="#fff" stroke="#766b98"/>
+    <text x="61" y="642" font-size="7" font-weight="700" fill="#403395">In Words: One Thousand Five Hundred Taka Only</text>
+    <path d="M81 669h109M338 669h109" stroke="#57515f"/>
+    <text x="135" y="681" text-anchor="middle" font-size="7" fill="#3a3541">Receiver Signature</text>
+    <text x="393" y="681" text-anchor="middle" font-size="7" fill="#3a3541">For: M/S. NILU SEWING PARTS</text>
+    <rect x="377" y="650" width="32" height="17" fill="#f7eef5"/><path d="M380 664q8-14 16-2t9-9" fill="none" stroke="#263c8b" stroke-width="1.2"/>
+    <rect x="40" y="686" width="440" height="11" fill="#159c93"/>
+    <text x="34" y="720" class="tiny muted">A4 PDF preview · Download · Print · Challan</text>
+    <rect x="216" y="738" width="88" height="4" rx="2" fill="#52677b"/>
+  </g>
+  <text x="1475" y="1868" text-anchor="middle" class="label">06 · A4 PREVIEW / PRINT / PDF</text>
+</svg>
